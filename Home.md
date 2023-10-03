@@ -1,8 +1,5 @@
 💭Bloom
 
-<br><br>
-
-<br><br>
 ![](.github/Bloom.png)
 ### 🖋 프로젝트 소개
 
