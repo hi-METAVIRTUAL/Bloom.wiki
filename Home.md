@@ -1,9 +1,9 @@
 💭Bloom
 
 <br><br>
-<p align="center"><img alt="Banner" src=".github/Bloom.png"></p>
-<br><br>
 
+<br><br>
+![](.github/Bloom.png)
 ### 🖋 프로젝트 소개
 
 ***
